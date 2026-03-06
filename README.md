@@ -1,1 +1,3 @@
-# git_test
+# git status
+Hello ODIN!!!
+i've been really happy to start this course, it feels different than cs50 and the mit courseware, because i believe its more tailored to people like me, people who want to learn code but not necessarily learn all cs concepts. i also like that it introduces very important skills early like learning bash and git, which is essential for getting a job in tech. js want to say thank you project odin!
